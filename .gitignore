@@ -1,0 +1,10 @@
+# LaTeX auxiliary and build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+build/*
+!build/.gitkeep

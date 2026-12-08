@@ -1,0 +1,114 @@
+% ==============================================================================
+% Letter of Recommendation (LOR) Starter Template
+% ==============================================================================
+% Paper size: Default is `letterpaper` (US/Canada standard).
+% To switch to A4 (EU/UK/Asia standard), replace `letterpaper` with `a4paper`.
+% Compile: pdflatex -interaction=nonstopmode letter.tex
+% ==============================================================================
+
+\documentclass[11pt,letterpaper]{article}
+
+% --- Core Typography & Encoding ---
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+% --- Page Layout ---
+\usepackage[
+  top=0.85in,
+  bottom=0.85in,
+  left=1.0in,
+  right=1.0in
+]{geometry}
+
+% --- Colors & Hyperlinks ---
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{1E3A5F}
+\definecolor{muted}{HTML}{4A5568}
+
+\usepackage[
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  pdftitle={Letter of Recommendation},
+  pdfauthor={[Recommender Name]}
+]{hyperref}
+
+% --- Paragraph & Page Styling ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65\baselineskip}
+\pagestyle{empty}
+\raggedbottom
+
+\begin{document}
+
+% --- Letterhead ---
+\begin{minipage}[t]{0.60\textwidth}
+  {\Large\bfseries\color{accent} [Recommender Name, Ph.D.]}\\[2pt]
+  {\small\color{muted}
+    [Title / Position, e.g., Associate Professor]\\[0pt]
+    [Department Name]\\[0pt]
+    [Institution / Company Name]
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.38\textwidth}
+  \raggedleft
+  {\small\color{muted}
+    [Street Address / Building]\\[0pt]
+    [City, State/Province, Postal Code]\\[0pt]
+    \href{mailto:recommender@institution.edu}{recommender@institution.edu}\\[0pt]
+    [+1 (555) 123-4567]
+  }
+\end{minipage}
+
+\vspace{6pt}
+{\color{accent}\hrule height 1.2pt}
+\vspace{10pt}
+
+% --- Date ---
+[Month Day, Year]
+
+\vspace{2pt}
+
+% --- Recipient Block ---
+[Recipient Name or Admissions Committee / Hiring Team]\\[0pt]
+[Target Program / Department / Team]\\[0pt]
+[Target University / Organization]\\[0pt]
+[City, Country]
+
+\vspace{2pt}
+
+% --- Subject Line ---
+\textbf{\color{accent} Re: Letter of Recommendation for [Candidate Full Name] --- [Target Program / Role]}
+
+\vspace{2pt}
+
+% --- Salutation ---
+Dear [Members of the Admissions Committee / Hiring Manager],
+
+% --- Body Paragraph 1: Opening, Capacity & Overall Endorsement ---
+It is my pleasure to strongly recommend [Candidate Name] for admission to [Target Program] at [Target Institution] (or for the [Target Role] position at [Company]). I have known [Candidate Name] for [Duration] in my capacity as [Recommender Role, e.g., thesis advisor / engineering manager / course instructor] at [Institution/Company]. Among the [Number] [students / engineers] I have [taught / supervised] over the past [X] years, [Candidate Name] stands out in the top [X]\% for [key differentiator, e.g., analytical rigor, independent research execution, and technical leadership].
+
+% --- Body Paragraph 2: Primary Evidence (STAR Format) ---
+During [Project / Course / Work Initiative], [Candidate Name] demonstrated exceptional [skill or trait] when faced with [specific challenge or research problem]. Rather than relying on standard approaches, [he/she/they] [concrete actions taken, tools/methods used, and independent initiative]. As a result, [measurable outcome, e.g., reduced latency by X\%, published/presented at Y, or achieved top grade in cohort], which directly contributed to [broader team or research impact].
+
+% --- Body Paragraph 3: Secondary Evidence, Collaboration & Character ---
+Beyond technical execution, [Candidate Name] brings maturity, clear communication, and collaborative leadership to [his/her/their] work. In [team setting, mentoring role, or cross-functional project], [he/she/they] [specific example of collaboration, ownership, or resilience under feedback]. [Optional: Brief, honest growth observation framed constructively, if appropriate for the target norm.]
+
+% --- Body Paragraph 4: Closing Endorsement ---
+For these reasons, I give [Candidate Name] my [highest / enthusiastic] recommendation without reservation. I am confident [he/she/they] will make a meaningful contribution to [Target Program / Team]. Please feel free to contact me at \href{mailto:recommender@institution.edu}{recommender@institution.edu} if I can provide any additional information.
+
+\vspace{6pt}
+
+% --- Signature Block ---
+Sincerely,
+
+\vspace{22pt} % Space for signature or \includegraphics
+
+\textbf{[Recommender Full Name, Credentials]}\\[0pt]
+[Title / Position]\\[0pt]
+[Department / Organization]\\[0pt]
+[Institutional Email] \textbar{} [Phone]
+
+\end{document}
