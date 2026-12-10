@@ -1,0 +1,124 @@
+% ==============================================================================
+% Letter of Recommendation (LOR)
+% Candidate : Chinmoy Sarkar
+% Target    : Master of Applied Cybersecurity (MACSec), Faculty of Computer
+%             Science, University of New Brunswick (UNB), Fredericton, Canada
+% Recommender: Dr. Mohammed Mahmudur Rahman, Associate Professor,
+%              Department of CSE, BAIUST
+% STATUS    : DRAFT — written by the candidate at the recommender's request,
+%             for the recommender's review, editing, signature, and official
+%             seal before it is sent to the university. Do NOT submit as-is.
+%             All [PLACEHOLDER: ...] / [VERIFY: ...] items must be confirmed
+%             or filled in by the recommender before signing.
+% Compile: pdflatex -interaction=nonstopmode letters/chinmoy-sarkar-unb-macsec-mahmudur-rahman.tex
+% ==============================================================================
+
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+\usepackage[
+  top=0.85in,
+  bottom=0.85in,
+  left=1.0in,
+  right=1.0in
+]{geometry}
+
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{1E3A5F}
+\definecolor{muted}{HTML}{4A5568}
+\definecolor{flag}{HTML}{B91C1C}
+
+\usepackage[
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  pdftitle={Letter of Recommendation - Chinmoy Sarkar - UNB MACSec},
+  pdfauthor={Dr. Mohammed Mahmudur Rahman}
+]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65\baselineskip}
+\pagestyle{empty}
+\raggedbottom
+
+\newcommand{\placeholder}[1]{\textit{\color{flag}[PLACEHOLDER: #1]}}
+
+\begin{document}
+
+% --- Letterhead ---
+\begin{minipage}[t]{0.62\textwidth}
+  {\Large\bfseries\color{accent} Dr. Mohammed Mahmudur Rahman}\\[2pt]
+  {\small\color{muted}
+    Associate Professor\\[0pt]
+    Department of Computer Science and Engineering (CSE)\\[0pt]
+    Bangladesh Army International University of Science and Technology (BAIUST)
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.36\textwidth}
+  \raggedleft
+  {\small\color{muted}
+    Syedpur, Adarsha Sadar\\[0pt]
+    Cumilla, Bangladesh\\[0pt]
+    \href{mailto:mahmudur.cse@baiust.ac.bd}{mahmudur.cse@baiust.ac.bd}\\[0pt]
+    +880 2339334212
+  }
+\end{minipage}
+
+\vspace{6pt}
+{\color{accent}\hrule height 1.2pt}
+\vspace{10pt}
+
+% --- Date ---
+\placeholder{Date of signing, within 12 months of submission}
+
+\vspace{2pt}
+
+Graduate Admissions Committee\\[0pt]
+Master of Applied Cybersecurity (MACSec) Program\\[0pt]
+Faculty of Computer Science, University of New Brunswick (UNB)\\[0pt]
+Fredericton, New Brunswick, Canada
+
+\vspace{2pt}
+
+\textbf{\color{accent} Re: Letter of Recommendation for Chinmoy Sarkar --- Master of Applied Cybersecurity (MACSec)}
+
+\vspace{2pt}
+
+Dear Members of the Admissions Committee,
+
+I am pleased to recommend Chinmoy Sarkar for admission to the Master of Applied Cybersecurity (MACSec) program at the University of New Brunswick. I am an Associate Professor in the Department of Computer Science and Engineering at the Bangladesh Army International University of Science and Technology (BAIUST), with a research and teaching background in cybersecurity, data science, and distributed systems. Mr. Sarkar completed his Bachelor of Science in Computer Science and Engineering at BAIUST (2022--2026), graduating with a CGPA of 3.32/4.00. I came to know him as \placeholder{his instructor/supervisor for <course or project name>, e.g., a cybersecurity, data science, or final-year capstone course} during \placeholder{term/year}. Among the students I have taught, Mr. Sarkar stood out for \placeholder{key differentiator -- e.g., interest in security-related problem-solving, independent initiative, technical maturity}.
+
+During \placeholder{course / capstone project / assignment title}, Mr. Sarkar addressed \placeholder{specific security, data, or systems problem he worked on}. \placeholder{Concrete actions, tools, or methods he applied, and any independent initiative shown.} This resulted in \placeholder{measurable, verifiable outcome -- e.g., grade achieved, working prototype, quality of final report}, directly relevant to the applied, hands-on focus of the MACSec program.
+
+Since graduating, Mr. Sarkar has worked professionally as a backend and cloud engineer, designing and deploying production systems using Node.js, TypeScript, PostgreSQL/MySQL/MongoDB, and containerized infrastructure on Docker, Kubernetes, and AWS. This practical engineering experience, combined with his academic grounding in computer science fundamentals, gives him a strong foundation for graduate-level work in applied cybersecurity. \placeholder{Optional: any direct observation of his collaboration, communication, or character in a classroom/lab/project setting.}
+
+For these reasons, I recommend Chinmoy Sarkar for admission to the MACSec program without reservation. I am confident he has the technical background, discipline, and motivation to succeed in your program. Please feel free to contact me at \href{mailto:mahmudur.cse@baiust.ac.bd}{mahmudur.cse@baiust.ac.bd} should you need any additional information.
+
+\vspace{6pt}
+
+Sincerely,
+
+\vspace{40pt} % Reserved space for the recommender's handwritten signature
+
+\noindent\begin{minipage}[t]{0.55\textwidth}
+  \textbf{Signature:} \underline{\hspace{5.2cm}}\\[18pt]
+  \textbf{Dr. Mohammed Mahmudur Rahman}\\[0pt]
+  Associate Professor\\[0pt]
+  Department of CSE, BAIUST\\[0pt]
+  mahmudur.cse@baiust.ac.bd
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.35\textwidth}
+  \raggedleft
+  \textbf{Official Seal / Stamp}\\[4pt]
+  \fbox{\rule{0pt}{2.4cm}\hspace{2.6cm}}
+\end{minipage}
+
+\vspace{10pt}
+{\small\color{flag}\textit{This letter must be printed on official BAIUST department letterhead (or this template's letterhead is retained as-is), reviewed and edited by Dr. Mohammed Mahmudur Rahman in his own words, and must bear his original signature and the department/university official seal before submission to UNB. All [PLACEHOLDER] items above must be resolved first.}}
+
+\end{document}

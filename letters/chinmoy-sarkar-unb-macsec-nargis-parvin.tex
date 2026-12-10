@@ -1,0 +1,123 @@
+% ==============================================================================
+% Letter of Recommendation (LOR)
+% Candidate : Chinmoy Sarkar
+% Target    : Master of Applied Cybersecurity (MACSec), Faculty of Computer
+%             Science, University of New Brunswick (UNB), Fredericton, Canada
+% Recommender: Dr. Nargis Parvin, Associate Professor, Department of CSE, BAIUST
+% STATUS    : DRAFT — written by the candidate at the recommender's request,
+%             for the recommender's review, editing, signature, and official
+%             seal before it is sent to the university. Do NOT submit as-is.
+%             All [PLACEHOLDER: ...] / [VERIFY: ...] items must be confirmed
+%             or filled in by the recommender before signing.
+% Compile: pdflatex -interaction=nonstopmode letters/chinmoy-sarkar-unb-macsec-nargis-parvin.tex
+% ==============================================================================
+
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+\usepackage[
+  top=0.85in,
+  bottom=0.85in,
+  left=1.0in,
+  right=1.0in
+]{geometry}
+
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{1E3A5F}
+\definecolor{muted}{HTML}{4A5568}
+\definecolor{flag}{HTML}{B91C1C}
+
+\usepackage[
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  pdftitle={Letter of Recommendation - Chinmoy Sarkar - UNB MACSec},
+  pdfauthor={Dr. Nargis Parvin}
+]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65\baselineskip}
+\pagestyle{empty}
+\raggedbottom
+
+\newcommand{\placeholder}[1]{\textit{\color{flag}[PLACEHOLDER: #1]}}
+
+\begin{document}
+
+% --- Letterhead ---
+\begin{minipage}[t]{0.62\textwidth}
+  {\Large\bfseries\color{accent} Dr. Nargis Parvin}\\[2pt]
+  {\small\color{muted}
+    Associate Professor\\[0pt]
+    Department of Computer Science and Engineering (CSE)\\[0pt]
+    Bangladesh Army International University of Science and Technology (BAIUST)
+  }
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.36\textwidth}
+  \raggedleft
+  {\small\color{muted}
+    Syedpur, Adarsha Sadar\\[0pt]
+    Cumilla, Bangladesh\\[0pt]
+    \href{mailto:nargis.cse@baiust.ac.bd}{nargis.cse@baiust.ac.bd}\\[0pt]
+    +880 2339334212
+  }
+\end{minipage}
+
+\vspace{6pt}
+{\color{accent}\hrule height 1.2pt}
+\vspace{10pt}
+
+% --- Date ---
+\placeholder{Date of signing, within 12 months of submission}
+
+\vspace{2pt}
+
+Graduate Admissions Committee\\[0pt]
+Master of Applied Cybersecurity (MACSec) Program\\[0pt]
+Faculty of Computer Science, University of New Brunswick (UNB)\\[0pt]
+Fredericton, New Brunswick, Canada
+
+\vspace{2pt}
+
+\textbf{\color{accent} Re: Letter of Recommendation for Chinmoy Sarkar --- Master of Applied Cybersecurity (MACSec)}
+
+\vspace{2pt}
+
+Dear Members of the Admissions Committee,
+
+I am writing to recommend Chinmoy Sarkar for admission to the Master of Applied Cybersecurity (MACSec) program at the University of New Brunswick. I am an Associate Professor in the Department of Computer Science and Engineering at the Bangladesh Army International University of Science and Technology (BAIUST), where Mr. Sarkar completed his Bachelor of Science in Computer Science and Engineering (2022--2026). My research background is in adaptive signal processing and wireless sensor networks, and I came to know Mr. Sarkar as \placeholder{his instructor for <course name(s)>, e.g., Computer Networks / Data Communication / Wireless Networks} during \placeholder{term/year}. Among the students I have taught, he distinguished himself through \placeholder{key differentiator -- e.g., clarity of technical reasoning, diligence, strong grasp of networking/security fundamentals}.
+
+During \placeholder{course / lab exercise / project title}, Mr. Sarkar was tasked with \placeholder{specific challenge or assignment}. \placeholder{Concrete actions he took and the approach he followed.} The result was \placeholder{measurable, verifiable outcome -- e.g., grade, successful lab demonstration, quality of submitted report}, which reflected a solid foundation in the networking and systems concepts directly relevant to cybersecurity.
+
+In the classroom, Mr. Sarkar was \placeholder{specific observation on participation, collaboration, or communication}. \placeholder{Optional: honest, constructive growth observation, if appropriate.} His subsequent professional work as a backend and cloud engineer -- building and deploying systems using Node.js, TypeScript, PostgreSQL/MySQL/MongoDB, Docker, and Kubernetes on AWS -- is consistent with the disciplined, systems-oriented approach he showed as a student.
+
+I am pleased to recommend Chinmoy Sarkar for admission to the MACSec program. I believe his academic background and demonstrated technical discipline will allow him to contribute meaningfully to your program. I am available at \href{mailto:nargis.cse@baiust.ac.bd}{nargis.cse@baiust.ac.bd} should you require any further information.
+
+\vspace{6pt}
+
+Sincerely,
+
+\vspace{40pt} % Reserved space for the recommender's handwritten signature
+
+\noindent\begin{minipage}[t]{0.55\textwidth}
+  \textbf{Signature:} \underline{\hspace{5.2cm}}\\[18pt]
+  \textbf{Dr. Nargis Parvin}\\[0pt]
+  Associate Professor\\[0pt]
+  Department of CSE, BAIUST\\[0pt]
+  nargis.cse@baiust.ac.bd
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.35\textwidth}
+  \raggedleft
+  \textbf{Official Seal / Stamp}\\[4pt]
+  \fbox{\rule{0pt}{2.4cm}\hspace{2.6cm}}
+\end{minipage}
+
+\vspace{10pt}
+{\small\color{flag}\textit{This letter must be printed on official BAIUST department letterhead (or this template's letterhead is retained as-is), reviewed and edited by Dr. Nargis Parvin in her own words, and must bear her original signature and the department/university official seal before submission to UNB. All [PLACEHOLDER] items above must be resolved first.}}
+
+\end{document}
