@@ -5,6 +5,8 @@ description: Replaces vague praise ("hardworking", "smart", "good team player") 
 
 # LOR Evidence Strengthener
 
+> Used throughout this Canadian-university-admissions LOR workspace (see `.claude/CLAUDE.md`). Canadian admissions committees weigh concrete, comparative evidence heavily (see `lor-letter-craft`); this skill is how every draft gets there.
+
 Use this skill during drafting or revision to eliminate hollow adjectives and elevate every claim with concrete scope, mechanism, and verified impact.
 
 ## Core Rule

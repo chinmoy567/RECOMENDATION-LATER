@@ -5,6 +5,8 @@ description: Writes tailored recommendation letters (academic PhD/MS, industry/s
 
 # LOR Drafter
 
+> Primary target for this workspace: **Canadian university graduate admissions** (see `.claude/CLAUDE.md` and `lor-letter-craft`/`lor-program-research`). The track-specific sections below (industry, scholarship, visa) exist for occasional non-Canada requests; default to the Academic track and Canadian norms unless told otherwise.
+
 Use this skill to compose a cohesive, persuasive, and authentic Letter of Recommendation from an approved intake brief and verified anecdotes.
 
 ## Core Principles

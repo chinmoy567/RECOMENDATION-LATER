@@ -5,6 +5,8 @@ description: Adapts voice, register, and evaluative framing based on who is writ
 
 # LOR Tone Calibrator
 
+> Default target geography for this workspace is **Canada** (see `.claude/CLAUDE.md`): use the "US / Canadian Academic & Industry" register below unless the user names a different country.
+
 Use this skill to ensure the letter sounds unmistakably like the actual recommender and matches the expectations of the target geography and institution.
 
 ## Dimension 1: Recommender Persona

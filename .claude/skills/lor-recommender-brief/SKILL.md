@@ -5,6 +5,8 @@ description: Build the "recommender packet" an applicant gives a referee - evide
 
 # Recommender brief (applicant -> referee)
 
+> Context: built for applicants applying to **Canadian universities** (see `.claude/CLAUDE.md`). Program-specific referee rules come from `lor-program-research`.
+
 Strong letters are specific, and referees can only be specific if reminded of concrete evidence. This skill produces a brief, not the letter. The referee writes and owns the letter.
 
 ## Choose referees

@@ -5,6 +5,8 @@ description: Translates approved letter text into clean, properly escaped LaTeX 
 
 # LOR LaTeX Formatter
 
+> Workspace default: letters are for **Canadian university admissions**, so default to `letterpaper` (not `a4paper`) and the 1–2 page academic norm described in `.claude/CLAUDE.md` and `lor-letter-craft`.
+
 Use this skill to convert an approved recommendation letter into publication-grade LaTeX built on the workspace template (`letter.tex`).
 
 ## Required Escaping & Typography Rules

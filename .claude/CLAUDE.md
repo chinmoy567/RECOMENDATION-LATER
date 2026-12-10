@@ -1,6 +1,23 @@
 # Letter of Recommendation (LOR) LaTeX & Claude Code Workflow
 
-This workspace is a self-contained environment for intake analysis, drafting, reviewing, refining, and compiling professional Letters of Recommendation (LORs) in LaTeX. Keep all project assets, drafts, outputs, and build artifacts inside this workspace.
+> **Scope: this entire workspace exists to produce Letters of Recommendation for admission to Canadian universities** (graduate/master's programs, primarily for a Bangladeshi applicant). Every skill, agent, template, and checklist here should be read with that target in mind unless a file explicitly says otherwise (e.g., a one-off US/EU/visa letter requested by the user).
+
+This workspace is a self-contained environment for intake analysis, drafting, reviewing, refining, and compiling professional Letters of Recommendation (LORs) in LaTeX, targeted at **Canadian university admissions**. Keep all project assets, drafts, outputs, and build artifacts inside this workspace.
+
+## 0. Is there a single "Canadian LOR format"? (researched answer)
+
+**No. There is no single mandated national template.** Canada has no centralized application system (unlike the US Common App); each university — and often each department/program within it — sets its own rules. However, researching McGill, UBC, Waterloo, Alberta, Manitoba, and Ontario Tech graduate admissions pages turns up consistent patterns you should always assume by default and verify per program with `lor-program-research`:
+
+- **Submission channel**: Most schools require the **referee** to submit directly through the university's online application portal (or Interfolio) — not the applicant. Several schools (UBC, Waterloo, Manitoba) explicitly **reject** letters emailed or mailed in by the applicant.
+- **Two formats exist side by side**: (a) a **free-form letter** on letterhead, or (b) a **mandatory structured form/questionnaire** (e.g., Alberta's rating-scale form with "top 5% / top 15% / top 25%..." boxes) — sometimes both are required together. Always check the specific program page.
+- **Count & type**: Typically **2–3 letters** (occasionally up to 4), usually preferring **academic referees** (professors/supervisors) over professional ones, especially for thesis-based/PhD programs.
+- **Required content on the letter itself**: addressed to the admissions committee, the **exact program name** stated clearly, **dated** (most schools require it dated within the **last 12 months**), referee's **title/position and institutional contact info**, and a **signature**.
+- **Referee email must be institutional**: free webmail (Gmail/Yahoo/Hotmail) addresses are often rejected outright.
+- **Length**: no fixed rule, but **1–2 pages** (roughly 500–900 words) is the accepted norm.
+- **No applicant- or relative-authored letters**: explicitly disallowed by several schools; the letter must be the referee's own words.
+- **Paper size**: `letterpaper`, not `a4paper` (US/Canada standard) — already the default in `letter.tex`.
+
+Bottom line: **treat "program-requirements.md" (built by `lor-program-researcher`/`lor-program-research`) as the actual source of truth per program**, and use the common pattern above only as a sane default while that research is pending.
 
 ## Workspace Layout
 

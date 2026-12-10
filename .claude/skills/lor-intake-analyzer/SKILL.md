@@ -5,6 +5,8 @@ description: Extracts key requirements from a target program, job, scholarship, 
 
 # LOR Intake Analyzer
 
+> This workspace's default target is **admission to a Canadian university** (see `.claude/CLAUDE.md`). Run `lor-program-research` first for the specific program's rules; this skill then maps evidence to those criteria.
+
 Use this skill at the start of every recommendation letter request to turn raw inputs (job/program description, CV/resume, recommender notes) into a verified, high-signal talking-points brief.
 
 ## Objectives
