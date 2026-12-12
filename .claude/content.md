@@ -38,3 +38,8 @@ Courses each referee taught Chinmoy, with grades earned.
 | CSE 301     | Integrated Design Project                            | A+    |
 | CSE 317     | Software Engineering and Design Patterns             | A+    |
 | CSE 318     | Software Engineering and Design Patterns Sessional   | A+    |
+
+### Referee-Specific Content (Nargis)
+
+- **Best batch coordinator**: Dr. Nargis Parvin was the batch coordinator for Chinmoy's batch — widely regarded as the best coordinator.
+- **Knows Chinmoy from the very beginning**: She has known Chinmoy since he first got admitted to the university and attended his very first class. Their acquaintance spans the entire duration of his undergraduate studies.
