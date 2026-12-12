@@ -94,3 +94,27 @@ Before drafting any recommendation letter, **gather or confirm all missing essen
 - Do **not** wait for the user to ask for a commit. Committing is automatic and mandatory.
 - **Never force-push** unless the user explicitly requests it.
 - **Push** only when the user explicitly asks to push.
+
+---
+
+## 6. Format vs. Content Rule — Shared Format, Independent Content
+
+This workspace has **9 letter files**: 3 referees × 3 universities. The relationship between them is:
+
+### Content (independent per referee)
+- Each referee (Mahmudur Rahman, Mamun Ahmed, Nargis Parvin) has **their own unique letter content** — different anecdotes, different perspectives, different observations about the candidate.
+- A single referee's letter is **the same content** across all 3 universities (UNB, MUN, UCalgary), with only the university name, program name, and address changed.
+- **Never copy content from one referee's letter into another referee's letter.**
+
+### Format (shared across ALL 9 files)
+- Any **formatting change** made to one letter must be applied to **all 9 files**. Formatting includes:
+  - Letterhead (logo, university name, department, address, contact info layout)
+  - Font sizes, font families, text styling
+  - Margins, spacing, paragraph indentation
+  - Color definitions and color usage
+  - Separator lines / rules
+  - Signature block layout (signature line, seal/stamp box)
+  - Page geometry, paper size
+  - LaTeX preamble packages and settings
+- When the user asks to change any formatting element, apply it to **every `.tex` file in `letters/`** — not just one.
+- After applying a format change, recompile all 9 PDFs.
