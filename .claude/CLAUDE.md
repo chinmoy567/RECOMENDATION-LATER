@@ -117,3 +117,15 @@ This workspace has **9 letter files**: 3 referees × 3 universities. The relatio
   - LaTeX preamble packages and settings
 - When the user asks to change any formatting element, apply it to **every `.tex` file in `letters/`** — not just one.
 - After applying a format change, recompile all 9 PDFs.
+
+---
+
+## 7. Auto-Compile Rule — Recompile PDF After Every Single Change
+
+**Every change to any `.tex` file must be immediately followed by recompiling that file to PDF.** This is a hard rule:
+
+- After **every** edit to a `.tex` file — no matter how small (a single word, a spacing tweak, a font change) — run `pdflatex` on that file immediately so the PDF reflects the change.
+- The user needs to **see** every change in the PDF. Never leave a `.tex` file edited without its corresponding PDF updated.
+- If a formatting change affects multiple files (per Rule 6), recompile **all** affected PDFs.
+- The compile-then-commit sequence for any `.tex` edit is: **edit → compile → verify PDF → commit & push**.
+- Move auxiliary files (`.aux`, `.log`, `.out`) to `build/` after each compilation (per Rule 2).
