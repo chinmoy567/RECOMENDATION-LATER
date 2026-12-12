@@ -85,10 +85,12 @@ Before drafting any recommendation letter, **gather or confirm all missing essen
 
 ---
 
-## 5. Version Control Rule (Ask First)
+## 5. Version Control Rule — Auto-Commit After Every Change
 
-- Before automating any `git` operations (or before initializing `git` in a fresh copy), **ask the user** whether they want:
-  1. Local commits only after changes,
-  2. Auto-commit and auto-push after changes, or
-  3. Manual git management only (no automatic commits or pushes).
-- **Never force-enable auto-push** unless the user explicitly confirms a remote repository exists and explicitly opts into auto-push.
+**Every single change must be committed immediately after it is made.** This is a hard rule:
+
+- After **every** file edit, file creation, or file deletion — no matter how small — run `git add` and `git commit` with a clear, descriptive commit message **before** moving on to the next task or responding to the user.
+- Do **not** batch multiple changes into one commit. Each logical change gets its own commit right away.
+- Do **not** wait for the user to ask for a commit. Committing is automatic and mandatory.
+- **Never force-push** unless the user explicitly requests it.
+- **Push** only when the user explicitly asks to push.
