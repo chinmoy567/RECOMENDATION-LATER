@@ -4,30 +4,50 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[top=0.6in,bottom=0.55in,left=0.95in,right=0.95in]{geometry}
+\usepackage[top=0.75in,bottom=0.6in,left=0.95in,right=0.95in]{geometry}
+\usepackage{graphicx}
 \usepackage{xcolor}
-\definecolor{accent}{HTML}{1E3A5F}
+% BAIUST brand colors (extracted from official logo)
+\definecolor{baiustgreen}{HTML}{1B5E20}
+\definecolor{baiustgold}{HTML}{D4A017}
+\definecolor{baiustdarkgreen}{HTML}{14472A}
 \definecolor{muted}{HTML}{4A5568}
 \definecolor{flag}{HTML}{B91C1C}
-\usepackage[colorlinks=true,urlcolor=accent,pdftitle={Letter of Recommendation - Chinmoy Sarkar - MUN MASc Software Engineering},pdfauthor={Dr. Mohammed Mahmudur Rahman}]{hyperref}
+\usepackage[colorlinks=true,urlcolor=baiustgreen,linkcolor=baiustgreen,pdftitle={Letter of Recommendation - Chinmoy Sarkar - MUN MASc Software Engineering},pdfauthor={Dr. Mohammed Mahmudur Rahman}]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.5\baselineskip}
 \pagestyle{empty}
 \raggedbottom
 \newcommand{\placeholder}[1]{\textit{\color{flag}[PLACEHOLDER: #1]}}
+
 \begin{document}
-\begin{center}
-  {\Large\bfseries\color{accent} Bangladesh Army International University of Science and Technology}\\[2pt]
-  {\small\color{muted} Department of Computer Science and Engineering (CSE) \textbar{} Syedpur, Adarsha Sadar, Cumilla, Bangladesh\\[0pt]
-  Tel: +880 2339334212 \textbar{} \href{https://baiust.ac.bd}{baiust.ac.bd}}
-\end{center}
-\vspace{-6pt}{\color{accent}\hrule height 1.2pt}\vspace{6pt}
+
+% ── LETTERHEAD ──────────────────────────────────────────────────────
+\noindent
+\begin{minipage}[c]{0.12\textwidth}
+  \includegraphics[width=\linewidth]{../../baiust-logo.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.84\textwidth}
+  \centering
+  {\Large\bfseries\color{baiustgreen} Bangladesh Army International University of Science and Technology}\\[3pt]
+  {\normalsize\color{baiustdarkgreen} Department of Computer Science and Engineering (CSE)}\\[3pt]
+  {\small\color{muted} Syedpur, Adarsha Sadar, Cumilla, Bangladesh}\\[2pt]
+  {\small\color{muted} Tel: +880\,2339334212 \quad Mobile: +880\,1756436655 \quad Email: \href{mailto:info@baiust.ac.bd}{info@baiust.ac.bd}}\\[2pt]
+  {\small\color{muted} Web: \href{https://baiust.ac.bd}{www.baiust.ac.bd}}
+\end{minipage}
+
+\vspace{4pt}
+{\color{baiustgold}\hrule height 1.8pt}
+\vspace{1pt}
+{\color{baiustgreen}\hrule height 0.6pt}
+\vspace{10pt}
+% ── END LETTERHEAD ─────────────────────────────────────────────────
 
 \placeholder{Date of signing, within 12 months of submission}
 
 Graduate Admissions Committee\\[0pt] Master of Applied Science in Software Engineering (MASc.SE)\\[0pt] Faculty of Engineering and Applied Science, Memorial University of Newfoundland\\[0pt] St.\ John's, Newfoundland and Labrador, Canada
 
-\textbf{\color{accent} Re: Letter of Recommendation for Chinmoy Sarkar --- Master of Applied Science in Software Engineering (MASc.SE)}
+\textbf{\color{baiustgreen} Re: Letter of Recommendation for Chinmoy Sarkar --- Master of Applied Science in Software Engineering (MASc.SE)}
 
 Dear Members of the Admissions Committee,
 
