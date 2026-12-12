@@ -87,13 +87,12 @@ Before drafting any recommendation letter, **gather or confirm all missing essen
 
 ## 5. Version Control Rule — Auto-Commit After Every Change
 
-**Every single change must be committed immediately after it is made.** This is a hard rule:
+**Every single change must be committed and pushed immediately after it is made.** This is a hard rule:
 
-- After **every** file edit, file creation, or file deletion — no matter how small — run `git add` and `git commit` with a clear, descriptive commit message **before** moving on to the next task or responding to the user.
-- Do **not** batch multiple changes into one commit. Each logical change gets its own commit right away.
-- Do **not** wait for the user to ask for a commit. Committing is automatic and mandatory.
+- After **every** file edit, file creation, or file deletion — no matter how small — run `git add`, `git commit` with a clear, descriptive commit message, and then `git push` **before** moving on to the next task or responding to the user.
+- Do **not** batch multiple changes into one commit. Each logical change gets its own commit and push right away.
+- Do **not** wait for the user to ask for a commit or push. Both are automatic and mandatory after every single task.
 - **Never force-push** unless the user explicitly requests it.
-- **Push** only when the user explicitly asks to push.
 
 ---
 
