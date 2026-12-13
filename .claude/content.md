@@ -3,6 +3,7 @@
 ## Work Experience
 
 - Currently working as a **Software Engineer** at **.it** (a software company).
+- Also does **freelance software development** on the side — builds custom software for various clients (e-commerce stores, pharmacies, retail shops, etc.).
 
 ---
 
