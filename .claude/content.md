@@ -55,7 +55,7 @@ Courses each referee taught Chinmoy, with grades earned.
 
 **Rescue Robot Capstone — Nargis's angle (SE methodology & integration)**
 
-- For his capstone, built a rescue robot with disciplined SE process: full methodology report, architecture document, operator manual, and test report.
+- For his fourth-year capstone project (separate from the Integrated Design Project course), built a rescue robot with disciplined SE process: full methodology report, architecture document, operator manual, and test report.
 - Applied design patterns from coursework: monitor pattern for process supervision, chain-of-validation for safety, pub-sub for telemetry.
 - Built a full-stack React dashboard with real-time mapping, two-way audio, AI person detection, and offline operation — integrated end-to-end from hardware to UI.
 - Wrote 187 automated tests (all passing) and tracked 13 issues with severity ratings. Ran the entire system offline with no cloud dependencies.
