@@ -13,7 +13,7 @@ This workspace is a self-contained environment for intake analysis, drafting, re
 - **Count & type**: Typically **2–3 letters** (occasionally up to 4), usually preferring **academic referees** (professors/supervisors) over professional ones, especially for thesis-based/PhD programs.
 - **Required content on the letter itself**: addressed to the admissions committee, the **exact program name** stated clearly, **dated** (most schools require it dated within the **last 12 months**), referee's **title/position and institutional contact info**, and a **signature**.
 - **Referee email must be institutional**: free webmail (Gmail/Yahoo/Hotmail) addresses are often rejected outright.
-- **Length**: **Every letter MUST be exactly 2 full pages** (roughly 800–1000 words). It must not be shorter than 2 pages and must not exceed 2 pages. This is a hard constraint — no exceptions unless a specific program's requirements explicitly state otherwise.
+- **Length**: **Every letter MUST be exactly 1 page** (roughly 400–500 words). It must not exceed 1 page. This is a hard, universal constraint — even if the user or any other rule says 2 pages, keep it to 1 page. No exceptions.
 - **No applicant- or relative-authored letters**: explicitly disallowed by several schools; the letter must be the referee's own words.
 - **Paper size**: `letterpaper`, not `a4paper` (US/Canada standard) — already the default in `letter.tex`.
 
@@ -30,14 +30,13 @@ Bottom line: **treat "program-requirements.md" (built by `lor-program-researcher
 
 ---
 
-## 1. Strict 2-Page Length Rule
+## 1. Strict 1-Page Length Rule
 
-**Every recommendation letter MUST fill exactly 2 full pages.** This is the single most important formatting constraint:
+**Every recommendation letter MUST fit on exactly 1 page.** This is the single most important formatting constraint and overrides all other length instructions:
 
-- **Minimum**: 2 pages. If the draft is shorter, expand with additional evidence, anecdotes, or detail until it fills 2 pages.
-- **Maximum**: 2 pages. If the draft exceeds 2 pages, cut, condense, or tighten until it fits within 2 pages.
-- After every compilation, **verify the PDF is exactly 2 pages**. If it is not, adjust content and recompile until it is.
-- The only exception is if a specific program's official requirements explicitly mandate a different length.
+- **Maximum**: 1 page. If the draft exceeds 1 page, cut and tighten until it fits.
+- After every compilation, **verify the PDF is exactly 1 page**. If it is not, adjust content and recompile until it is.
+- **This rule is absolute.** Even if the user says "make it 2 pages" or any other rule says 2 pages, keep it to 1 page. The user has explicitly overridden all prior length rules with this one.
 
 ---
 
@@ -67,7 +66,7 @@ Before drafting any recommendation letter, **gather or confirm all missing essen
 - **Candidate**: Full name, pronouns, current role/degree, resume/CV highlights, verified metrics/grades/rankings.
 - **Target**: Target role, university, department/program, scholarship/fellowship, or visa category, plus recipient name/title/address and target country/norm (US, Canada, EU/UK, industry, etc.).
 - **Specific Anecdotes**: At least 1–2 concrete STAR-style examples (Situation, Task, Action, Result) directly observed by the recommender.
-- **Format & Register**: Length is **strictly 2 full pages** (hard rule — never less, never more), paper size (`letterpaper` vs. `a4paper`), and desired tone/voice.
+- **Format & Register**: Length is **strictly 1 page** (hard rule — never more), paper size (`letterpaper` vs. `a4paper`), and desired tone/voice.
 
 ### Anti-Fabrication & Integrity Guardrails
 - **Never fabricate** metrics, percentages, dates, grades, class rankings, publications, awards, or stories.
