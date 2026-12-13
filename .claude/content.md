@@ -1,3 +1,11 @@
+# Candidate Profile
+
+## Work Experience
+
+- Currently working as a **Software Engineer** at **.it** (a software company).
+
+---
+
 # Referee–Course Mapping
 
 Courses each referee taught Chinmoy, with grades earned.
