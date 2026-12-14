@@ -2,7 +2,7 @@
 
 > **Applicant**: Chinmoy Sarkar
 > **Background**: B.Sc. CSE, BAIUST (2022–2026), CGPA 3.32/4.00; backend/cloud engineer post-graduation
-> **Referees**: Dr. Mohammed Mahmudur Rahman, Mamun Ahmed, Dr. Nargis Parvin (all BAIUST CSE)
+> **Referees**: Dr. Mohammed Mahmudur Rahman, Mamun Ahmed (all BAIUST CSE)
 > **Research date**: 2026-12-12
 
 ---

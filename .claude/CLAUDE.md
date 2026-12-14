@@ -97,10 +97,10 @@ Before drafting any recommendation letter, **gather or confirm all missing essen
 
 ## 6. Format vs. Content Rule — Shared Format, Independent Content
 
-This workspace has **9 letter files**: 3 referees × 3 universities. The relationship between them is:
+This workspace has **6 letter files**: 2 referees × 3 universities. The relationship between them is:
 
 ### Content (independent per referee)
-- Each referee (Mahmudur Rahman, Mamun Ahmed, Nargis Parvin) has **their own unique letter content** — different anecdotes, different perspectives, different observations about the candidate.
+- Each referee (Mahmudur Rahman, Mamun Ahmed) has **their own unique letter content** — different anecdotes, different perspectives, different observations about the candidate.
 - A single referee's letter is **the same content** across all 3 universities (UNB, MUN, UCalgary), with only the university name, program name, and address changed.
 - **Never copy content from one referee's letter into another referee's letter.**
 
@@ -115,7 +115,7 @@ This workspace has **9 letter files**: 3 referees × 3 universities. The relatio
   - Page geometry, paper size
   - LaTeX preamble packages and settings
 - When the user asks to change any formatting element, apply it to **every `.tex` file in `letters/`** — not just one.
-- After applying a format change, recompile all 9 PDFs.
+- After applying a format change, recompile all 6 PDFs.
 
 ---
 
