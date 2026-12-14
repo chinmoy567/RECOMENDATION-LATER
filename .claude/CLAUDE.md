@@ -30,12 +30,14 @@ Bottom line: **treat "program-requirements.md" (built by `lor-program-researcher
 
 ---
 
-## 1. Strict 1-Page Length Rule
+## 1. Strict 1-Page Length Rule (No Blank Spaces)
 
-**Every recommendation letter MUST fit on exactly 1 page.** This is the single most important formatting constraint and overrides all other length instructions:
+**Every recommendation letter MUST fit on exactly 1 page AND fill the entire page with no visible blank spaces.** This is the single most important formatting constraint and overrides all other length instructions:
 
 - **Maximum**: 1 page. If the draft exceeds 1 page, cut and tighten until it fits.
-- After every compilation, **verify the PDF is exactly 1 page**. If it is not, adjust content and recompile until it is.
+- **Minimum**: The content must fill the full page. If there is noticeable blank space between the body text and the signature block, **add more content** (expand details, add relevant sentences) until the page is properly filled.
+- After every compilation, **verify the PDF is exactly 1 page with no blank gaps**. If it is not, adjust content and recompile until it is.
+- Use `\flushbottom` (not `\raggedbottom`) and `\vfill` before the signature block to push it to the page bottom.
 - **This rule is absolute.** Even if the user says "make it 2 pages" or any other rule says 2 pages, keep it to 1 page. The user has explicitly overridden all prior length rules with this one.
 
 ---
