@@ -35,6 +35,7 @@ Courses each referee taught Chinmoy, with grades earned.
 | CSE 322     | Data Communications Sessional                | A+    |
 | CSE 314     | Database Management System Sessional         | A+    |
 | CSE 315     | Computer Architecture and Design             | A+    |
+| CSE 318     | Software Engineering and Design Patterns Sessional   | A+    |
 
 ### Referee-Specific Content (Mamun)
 
@@ -55,7 +56,6 @@ Courses each referee taught Chinmoy, with grades earned.
 | CSE 214     | Object Oriented Programming Language Sessional       | A+    |
 | CSE 301     | Integrated Design Project                            | A+    |
 | CSE 317     | Software Engineering and Design Patterns             | A+    |
-| CSE 318     | Software Engineering and Design Patterns Sessional   | A+    |
 
 ### Referee-Specific Content (Nargis)
 
