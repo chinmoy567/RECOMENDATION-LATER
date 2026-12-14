@@ -28,7 +28,7 @@ Courses each referee taught Chinmoy, with grades earned.
 - **Title**: Associate Professor, Department of CSE, BAIUST (28 Dec 2025 - Present). Previously at USTC, SUB, and IIUC.
 - **Education**: PhD in Science & Technology (University Sains Islam Malaysia, 2024); M.Sc. in Computing System Engineering (Politecnico Di Milano, Italy, 2011); B.Sc. in CSE (IIUC, 2005).
 - **Research areas**: Distributed Database, Cyber Security, Data Science & Big Data, Human-Computer Interaction, Artificial Intelligence & Machine Learning.
-- **Batch coordinator**: Served as the batch coordinator for Chinmoy's cohort throughout his undergraduate studies — has known him since his very first class at the university (four years of continuous observation).
+- **Relationship**: Taught Chinmoy in five courses (Artificial Intelligence, Data Mining, Machine Learning, Computer and Cyber Security) over his undergraduate studies.
 
 **Rescue Robot Capstone — Mahmudur Rahman's angle (SE methodology & documentation)**
 
@@ -56,6 +56,7 @@ Courses each referee taught Chinmoy, with grades earned.
 - **Title**: Associate Professor and Head of the Department, Department of CSE, BAIUST (June 2024 - Present). Previously Assistant Professor at BAIUST (June 2017 - June 2024), and before that at Britannia University and Motorola.
 - **Education**: PhD (part-time, enrolled) at BUET; M.Sc. in Signal Processing and Telecommunications (Blekinge Institute of Technology, Sweden, 2010-2013); B.Sc. in CSE (CUET, 2001-2005).
 - **Research areas**: Blockchain (Ethereum, Hyperledger), Machine/Deep Learning, Image Processing, Signal Processing, Wireless Networks, IoT.
+- **Batch coordinator**: Served as the batch coordinator for Chinmoy's cohort throughout his undergraduate studies — has known him since his very first class at the university (four years of continuous observation).
 
 **Rescue Robot Capstone — Mamun's angle (systems & safety)**
 
