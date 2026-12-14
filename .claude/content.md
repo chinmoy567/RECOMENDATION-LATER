@@ -30,6 +30,13 @@ Courses each referee taught Chinmoy, with grades earned.
 - **Research areas**: Distributed Database, Cyber Security, Data Science & Big Data, Human-Computer Interaction, Artificial Intelligence & Machine Learning.
 - **Relationship**: Taught Chinmoy in five courses (Artificial Intelligence, Data Mining, Machine Learning, Computer and Cyber Security) over his undergraduate studies.
 
+**Lab Performance (Mahmudur Rahman's courses)**
+
+- Chinmoy was consistently a top performer in all lab/sessional courses. He never faced difficulties or problems in any lab work throughout his undergraduate studies.
+- In Data Mining Sessional (CSE 442), he earned an A+ — his lab work was always thorough, well-executed, and among the best in the class.
+- In Machine Learning Sessional (CSE 412), he earned an A- — he handled all practical assignments and lab experiments with confidence and skill.
+- Across all labs Mahmudur Rahman supervised, Chinmoy stood out as one of the most capable and reliable students, completing every lab task efficiently and correctly.
+
 **Rescue Robot Capstone — Mahmudur Rahman's angle (SE methodology & documentation)**
 
 - For his fourth-year capstone project, built a teleoperated rescue robot decomposed into four independent modules (Arduino firmware, Pi control server, Pi media server, React dashboard) communicating through explicitly defined protocol contracts.
@@ -61,6 +68,13 @@ Courses each referee taught Chinmoy, with grades earned.
   - **Fall 2020 – June 2024**: Mamun was Assistant Professor and batch coordinator for Chinmoy's cohort from the time Chinmoy was admitted/enrolled at BAIUST. He knew Chinmoy from day one of university.
   - **June 2024 onwards**: Promoted to Associate Professor and appointed Head of the Department. After the promotion, he also took on additional courses, deepening his academic interaction with Chinmoy.
   - He has known Chinmoy from his very first semester (Fall 2020) to his very last semester (2026) — the full span of his undergraduate journey.
+
+**Lab Performance (Mamun's courses)**
+
+- Chinmoy excelled in every single lab/sessional course under Mamun — earning A+ in all seven sessional/lab courses (Digital Logic Design Sessional, Operating System Sessional, Data Communications Sessional, Database Management System Sessional, Software Engineering and Design Patterns Sessional, and others).
+- He was always the top performer in lab work. He never struggled or faced any problems in any lab throughout his entire university life.
+- His lab submissions were consistently among the best in the batch — thorough, well-structured, and completed ahead of time.
+- As batch coordinator who observed Chinmoy from Fall 2020 through his final semester, Mamun can attest that this consistent lab excellence was not limited to one course or one semester — it was a pattern across his entire undergraduate career.
 
 **Rescue Robot Capstone — Mamun's angle (systems & safety)**
 
