@@ -56,7 +56,11 @@ Courses each referee taught Chinmoy, with grades earned.
 - **Title**: Associate Professor and Head of the Department, Department of CSE, BAIUST (June 2024 - Present). Previously Assistant Professor at BAIUST (June 2017 - June 2024), and before that at Britannia University and Motorola.
 - **Education**: PhD (part-time, enrolled) at BUET; M.Sc. in Signal Processing and Telecommunications (Blekinge Institute of Technology, Sweden, 2010-2013); B.Sc. in CSE (CUET, 2001-2005).
 - **Research areas**: Blockchain (Ethereum, Hyperledger), Machine/Deep Learning, Image Processing, Signal Processing, Wireless Networks, IoT.
-- **Batch coordinator**: Served as the batch coordinator for Chinmoy's cohort throughout his undergraduate studies — has known him since his very first class at the university (four years of continuous observation).
+- **Batch coordinator**: Served as the batch coordinator for Chinmoy's cohort throughout his undergraduate studies — has known him since his very first class at the university (Fall 2020 through his final semester in 2026, over six years of continuous observation).
+- **Timeline with Chinmoy**:
+  - **Fall 2020 – June 2024**: Mamun was Assistant Professor and batch coordinator for Chinmoy's cohort from the time Chinmoy was admitted/enrolled at BAIUST. He knew Chinmoy from day one of university.
+  - **June 2024 onwards**: Promoted to Associate Professor and appointed Head of the Department. After the promotion, he also took on additional courses, deepening his academic interaction with Chinmoy.
+  - He has known Chinmoy from his very first semester (Fall 2020) to his very last semester (2026) — the full span of his undergraduate journey.
 
 **Rescue Robot Capstone — Mamun's angle (systems & safety)**
 
