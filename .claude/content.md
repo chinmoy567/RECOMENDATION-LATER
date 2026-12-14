@@ -13,7 +13,7 @@ Courses each referee taught Chinmoy, with grades earned.
 
 ---
 
-## Arif (Dr. Arif)
+## Mahmudur Rahman (Dr. Mohammed Mahmudur Rahman)
 
 | Course Code | Course Name                          | Grade |
 |-------------|--------------------------------------|-------|
@@ -22,6 +22,18 @@ Courses each referee taught Chinmoy, with grades earned.
 | —           | Artificial Intelligence              | A     |
 | —           | Data Mining                          | A     |
 | CSE 442     | Data Mining Sessional                | A+    |
+
+### Referee-Specific Content (Mahmudur Rahman)
+
+- **Research background**: Adaptive signal processing and wireless sensor networks.
+- **Batch coordinator**: Served as the batch coordinator for Chinmoy's cohort throughout his undergraduate studies — has known him since his very first class at the university (four years of continuous observation).
+
+**Rescue Robot Capstone — Mahmudur Rahman's angle (SE methodology & documentation)**
+
+- For his fourth-year capstone project, built a teleoperated rescue robot decomposed into four independent modules (Arduino firmware, Pi control server, Pi media server, React dashboard) communicating through explicitly defined protocol contracts.
+- Applied design patterns in practice: monitor pattern for process supervision with automatic crash recovery, chain-of-validation pattern where both server and firmware independently verified every command before motors could move.
+- Dashboard featured real-time mapping, two-way audio, browser-based AI person detection, all running offline over local Wi-Fi with no cloud dependencies.
+- Wrote 187 automated tests (all passing) and produced professional-grade documentation: methodology report, architecture document, operator manual, and test report.
 
 ---
 
