@@ -23,6 +23,7 @@ Bottom line: **treat "program-requirements.md" (built by `lor-program-researcher
 
 - `letter.tex` — Base LaTeX starter template (`letterpaper` default; switchable to `a4paper`). Do not overwrite with one-off drafts unless explicitly requested; copy or save tailored letters to `letters/` when keeping multiple versions.
 - `letter.pdf` — Compiled PDF output from `letter.tex`.
+- `referee-profiles.md` — Official BAIUST profile links and verified background (teaching years, titles, degrees) for Mamun Ahmed and Dr. Mahmudur Rahman, the two referees. Consult it, and re-check the linked pages, whenever referee information is needed.
 - `build/` — Destination for LaTeX auxiliary files (`.aux`, `.log`, `.out`) so the root folder stays clean.
 - `letters/` — Tailored or finalized letters organized by candidate/target/recommender (e.g., `letters/jane-doe-mit-phd-prof-smith.tex`).
 - `.claude/skills/` — Modular skill definitions (`SKILL.md`).
