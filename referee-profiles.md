@@ -8,7 +8,7 @@ Both referees are giving the recommendation letters. Use these official BAIUST p
 - Associate Professor and Head of the Department, CSE, BAIUST (June 2024 - present); Additional Director, IQAC
 - Assistant Professor, BAIUST, June 2017 - June 2024; Lecturer, BAIUST, Feb 2016 - June 2017
 - Senior Lecturer, Britannia University, Dec 2015 - Feb 2016; Lecturer, Britannia University, Oct 2013 - Dec 2015
-- Page states "about 14 years of teaching experience (full time)" (dated teaching entries start Oct 2013, so [VERIFY] which figure to use)
+- Page states "about 14 years of teaching experience (full time)" (used in letter)
 - Industry: RF Planning and Optimization Engineer, Motorola Bangladesh, 2006-2009
 - B.Sc. CSE, CUET (2001-2005); M.Sc. Signal Processing and Telecommunications, Blekinge Institute of Technology, Sweden (2010-2013); PhD (part time) CSE, BUET, ongoing (no completion year on page)
 - Research: blockchain, machine/deep learning, image processing, signal processing, wireless networks, IoT
