@@ -130,3 +130,17 @@ This workspace has **6 letter files**: 2 referees × 3 universities. The relatio
 - If a formatting change affects multiple files (per Rule 6), recompile **all** affected PDFs.
 - The compile-then-commit sequence for any `.tex` edit is: **edit → compile → verify PDF → commit & push**.
 - Move auxiliary files (`.aux`, `.log`, `.out`) to `build/` after each compilation (per Rule 2).
+
+---
+
+## 8. Distinct Wording Rule — Same Facts, Different Language
+
+The two referees' letters must **never read as the same letter**. Where both referees truthfully speak to the same thing (e.g., the candidate's punctuality, lab performance, capstone work, ranking, work ethic), they may state the same **fact**, but each must express it in **different language**.
+
+- **No shared sentences**: No sentence (or near-identical sentence differing by a word or two) may appear in both referees' letters. This applies within one referee's three university versions only in the sense that they stay identical to each other (Rule 6) — it applies **strictly between Mahmudur Rahman and Mamun Ahmed**.
+- **Different phrasing, structure, and opening**: Vary vocabulary, sentence structure, sentence order, paragraph order, and how each paragraph opens and closes. Do not just swap synonyms in the same skeleton.
+- **Different angle**: When a fact overlaps, each referee should describe it from their own vantage point (their course/lab/setting, what they personally saw, their own anecdote or example) and in their own voice and register (e.g., one more formal and measured, the other warmer and more conversational).
+- **Facts stay identical, never invented**: The underlying facts (grades, ranks, dates, project names) must still agree and remain verified (see Anti-Fabrication guardrails). Rewording must not change meaning or add unverified details.
+- **Scope**: This rule concerns **content/wording only**. Format (Rule 6) stays identical across all files — do not vary letterhead, fonts, spacing, or layout to make letters "look different".
+- **Check before finishing**: After any content edit, compare the two referees' letters side by side. If any sentence or distinctive phrase is shared, rewrite one until it is distinct, then recompile (Rule 7) and verify the letter is still exactly 1 page with no blank space (Rule 1).
+- Use the `lor-ai-tell-auditor` / `lor-humanizer` agents to detect repeated phrasing across letters when in doubt.
