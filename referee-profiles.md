@@ -23,3 +23,8 @@ Both referees are giving the recommendation letters. Use these official BAIUST p
 - B.Sc. CSE, IIUC (2005); M.Sc. Computing System Engineering, Politecnico di Milano (2011); PhD, Universiti Sains Islam Malaysia (2024)
 - Research: distributed databases, cyber security, data science and big data, HCI, AI and machine learning
 - [VERIFY] The page shows him at BAIUST only since Dec 2025, but his letter says he taught the candidate in five courses (admitted Fall 2022). Confirm how/when he taught the candidate at BAIUST.
+
+## Confirmed by the candidate (2026-12-16)
+- Mamun Ahmed was the candidate's batch coordinator from Fall 2022 (profile page shows him as Assistant Professor then; Associate Professor and Head only from June 2024, when the batch coordinator changed). After June 2024 he taught the candidate further courses.
+- He taught the candidate seven courses (theory and sessional); the candidate earned A+ in all of them.
+- Letterhead details checked against baiust.ac.bd on 2026-12-16: Syedpur, Adarsha Sadar, Cumilla; Tel 02339334212; info@baiust.ac.bd. The department page lists him as "Head of the Department (Acting)" while his own page does not say "Acting".
