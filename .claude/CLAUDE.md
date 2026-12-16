@@ -145,3 +145,16 @@ The two referees' letters must **never read as the same letter**. Where both ref
 - **Scope**: This rule concerns **content/wording only**. Format (Rule 6) stays identical across all files — do not vary letterhead, fonts, spacing, or layout to make letters "look different".
 - **Check before finishing**: After any content edit, compare the two referees' letters side by side. If any sentence or distinctive phrase is shared, rewrite one until it is distinct, then recompile (Rule 7) and verify the letter is still exactly 1 page with no blank space (Rule 1).
 - Use the `lor-ai-tell-auditor` / `lor-humanizer` agents to detect repeated phrasing across letters when in doubt.
+
+---
+
+## 9. Plain Writing Rule — No AI-Style Filler, Ever
+
+Letters must read like a real professor explaining things to Canadian university teachers, in simple everyday words. This rule applies to every letter and every edit, and it overrides Rule 1's "fill the page" whenever the two seem to conflict.
+
+- **Never fill blank space with filler.** Do not pad with generic praise, restated points, vague claims, or inflated sentences just to fill the page. Blank space is better than AI-sounding padding.
+- **Fill space only with real facts.** Use verified details from the user, the referee's own observations, `referee-profiles.md`, or the capstone repo (https://github.com/baiust999/robort-code-from-pi). If there is not enough real material, stop and ask the user for more. Do not invent anything.
+- **Write simply and briefly.** Short, plain sentences. No technical jargon (firmware, servers, supervisors, protocols and similar) unless the committee needs it. Explain a thing once, in a few words. Do not over-explain or add detail the user did not give.
+- **Follow the user's content.** When the user says what to write, use their facts and keep to their scope. Do not add extra detail, extra clients, or extra explanation of your own.
+- **No AI-tell wording**: avoid phrases such as "testament to", "demonstrates a remarkable", "invaluable asset", "it is worth noting", "goes above and beyond", "a rare combination", "stands out", and stacked superlatives.
+- **Check before finishing**: reread each edited paragraph and ask whether a real professor would write it. Cut anything that sounds like padding or an AI wrote it. Then recompile (Rule 7). If blank space remains, tell the user and ask for real material.
