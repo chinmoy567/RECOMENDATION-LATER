@@ -15,13 +15,15 @@ Both referees are giving the recommendation letters. Use these official BAIUST p
 - 27 publications (10 journal, 16 conference, 1 book)
 
 ## Dr. Mohammed Mahmudur Rahman
-- Page: https://baiust.ac.bd/dr-mohammed-mahmudur-rahman/
+- Page: https://baiust.ac.bd/dr-mohammed-mahmudur-rahman/ (re-checked 2026-12-17; page footer reads ©2023 BAIUST, so it may lag)
 - Email: mahmudur.cse@baiust.ac.bd
-- Associate Professor, CSE, BAIUST, 28 Dec 2025 - present
-- Associate Professor: USTC (15 Jul - 27 Dec 2025), Southern University Bangladesh (25 Aug 2024 - 14 Jul 2025), IIUC (27 Jul 2022 - 31 Aug 2024)
-- Assistant Professor, IIUC, 28 Mar 2015 - 26 Jul 2022; Lecturer, IIUC, 1 Nov 2011 - 27 Mar 2015
-- B.Sc. CSE, IIUC (2005); M.Sc. Computing System Engineering, Politecnico di Milano (2011); PhD, Universiti Sains Islam Malaysia (2024)
-- Research: distributed databases, cyber security, data science and big data, HCI, AI and machine learning
+- Associate Professor, Dept. of CSE, BAIUST, 28 Dec 2025 - present
+- Associate Professor: University of Science & Technology Chittagong (USTC), 15 Jul - 27 Dec 2025; Southern University Bangladesh (SUB), 25 Aug 2024 - 14 Jul 2025; International Islamic University Chittagong (IIUC), 27 Jul 2022 - 31 Aug 2024
+- Assistant Professor, IIUC, 28 Mar 2015 - 26 Jul 2022; Lecturer, IIUC, 1 Nov 2011 - 27 Mar 2015 (about 15 years of service by Dec 2026; page gives no total)
+- B.Sc. CSE, IIUC (2005); M.Sc. Computing System Engineering, Politecnico di Milano, Italy (2011); PhD in Science & Technology, University Sains Islam Malaysia (2024; spelling as on page)
+- Research ("Field of Work"): Distributed Database, Cyber Security, Data Science & Big Data, Human-Computer Interaction, AI & Machine Learning
+- Publications: no count on page; about 31 listed entries (13 under Publications, 18 under Conference). Recent examples: 2024 Computer Fraud & Security (cybersecurity training and employee behaviour); 2024 Int. J. Computing (Wasserstein GAN); 2024 STI/IEEE (sentiment-integrated app recommendation)
+- Page lists no courses taught
 - [VERIFY] The page shows him at BAIUST only since Dec 2025, but his letter says he taught the candidate in five courses (admitted Fall 2022). Confirm how/when he taught the candidate at BAIUST.
 
 ## Confirmed by the candidate (2026-12-16)

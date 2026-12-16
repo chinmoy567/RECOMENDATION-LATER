@@ -13,7 +13,7 @@
 |---|---|
 | **Program** | Master of Applied Cybersecurity (MACSec) |
 | **Faculty** | Faculty of Computer Science |
-| **Program type** | Course-based, 1 year (Fall + Winter + Summer) |
+| **Program type** | Course-based, full-time, 16 months (four terms), St. John's campus. 21 credit hours core + 9 elective (7 core courses: ENGI 9818, 9867, 9874, 9839, 9837 Capstone, COMP 6901, COMP 6905) |
 | **Reference letters** | **3 letters required** |
 | **Submission method** | Applicant requests references electronically through the portal (https://apply.unb.ca/); referee submission route not explicitly described on the page |
 | **Structured form** | None mentioned |
@@ -38,13 +38,13 @@
 
 ---
 
-## 2. Memorial University of Newfoundland (MUN) — MASc in Software Engineering
+## 2. Memorial University of Newfoundland (MUN) — MAScSE in Software Engineering
 
 | Item | Requirement |
 |---|---|
-| **Program** | Master of Applied Science in Software Engineering (MASc.SE) |
-| **Faculty** | Faculty of Engineering and Applied Science |
-| **Program type** | Graduate (thesis/course options — check Calendar) |
+| **Program** | Master of Applied Science in Software Engineering (MAScSE) |
+| **Faculty** | Offered jointly by the Faculty of Science and the Faculty of Engineering and Applied Science |
+| **Program type** | Course-based, full-time, 16 months (four terms), St. John's campus. 21 credit hours core + 9 elective (7 core courses: ENGI 9818, 9867, 9874, 9839, 9837 Capstone, COMP 6901, COMP 6905) |
 | **Reference letters** | **2 letters of appraisal ("Grad Reference")** |
 | **Submission method** | Online only. Applicant enters referee names/emails in the application; Memorial emails referees a unique link to an online reference form. Do NOT mail or drop off documents. |
 | **Structured form** | Yes — referees fill in an online reference letter form (content of form not described publicly) |
@@ -62,9 +62,10 @@
 | **Verification** | Memorial verifies all documents including reference letters |
 | **Contact** | Dr. Stephen Czarnuch (sczarnuch@mun.ca), Nicole Parisi (nparisi@mun.ca), gradapply@mun.ca |
 
-**Letter addressing**: Graduate Admissions Committee, Master of Applied Science in Software Engineering (MASc.SE), Faculty of Engineering and Applied Science, Memorial University of Newfoundland, St. John's, Newfoundland and Labrador, Canada
+**Letter addressing**: Graduate Admissions Committee, Master of Applied Science in Software Engineering (MAScSE), Faculty of Science and Faculty of Engineering and Applied Science, Memorial University of Newfoundland, St. John's, Newfoundland and Labrador, Canada
 
 **Sources**:
+- https://www.mun.ca/become/graduate/programs-and-courses/software-engineering/ (program page; checked 2026-12-17)
 - https://www.mun.ca/engineering/graduate/programs/software-engineering/
 - https://www.mun.ca/engineering/ece/graduate/
 - https://www.mun.ca/become/graduate/apply-to-memorial/
@@ -78,7 +79,7 @@
 |---|---|
 | **Program** | Master of Engineering (MEng) in Software Engineering, Electrical and Computer Engineering |
 | **Faculty** | Schulich School of Engineering |
-| **Program type** | Course-based |
+| **Program type** | Course-based, full-time, 16 months (four terms), St. John's campus. 21 credit hours core + 9 elective (7 core courses: ENGI 9818, 9867, 9874, 9839, 9837 Capstone, COMP 6901, COMP 6905) |
 | **Reference letters** | **"None" listed on the official program page** — no reference letters required for this course-based MEng |
 | **Submission method** | N/A |
 | **Structured form** | N/A |
@@ -104,7 +105,7 @@
 
 ## Summary Comparison
 
-| | UNB MACSec | MUN MASc.SE | UCalgary MEng Software |
+| | UNB MACSec | MUN MAScSE | UCalgary MEng Software |
 |---|---|---|---|
 | **Letters required** | 3 | 2 | None |
 | **Submission** | Electronic via portal | Referee via emailed link | N/A |
