@@ -24,7 +24,7 @@ Both referees are giving the recommendation letters. Use these official BAIUST p
 - Research ("Field of Work"): Distributed Database, Cyber Security, Data Science & Big Data, Human-Computer Interaction, AI & Machine Learning
 - Publications: no count on page; about 31 listed entries (13 under Publications, 18 under Conference). Recent examples: 2024 Computer Fraud & Security (cybersecurity training and employee behaviour); 2024 Int. J. Computing (Wasserstein GAN); 2024 STI/IEEE (sentiment-integrated app recommendation)
 - Page lists no courses taught
-- [VERIFY] The page shows him at BAIUST only since Dec 2025, but his letter says he taught the candidate in five courses (admitted Fall 2022). Confirm how/when he taught the candidate at BAIUST.
+- [VERIFY] The page shows him at BAIUST only since Dec 2025, but his letter says he taught the candidate in four courses (admitted Fall 2022). Confirm how/when he taught the candidate at BAIUST.
 
 ## Confirmed by the candidate (2026-12-16)
 - Mamun Ahmed was the candidate's batch coordinator from Fall 2022 (profile page shows him as Assistant Professor then; Associate Professor and Head only from June 2024, when the batch coordinator changed). After June 2024 he taught the candidate further courses.

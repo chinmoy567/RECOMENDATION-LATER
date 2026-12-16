@@ -28,7 +28,7 @@ Courses each referee taught Chinmoy, with grades earned.
 - **Title**: Associate Professor, Department of CSE, BAIUST (28 Dec 2025 - Present). Previously Associate Professor at USTC (2025), SUB (2024-25) and IIUC (2022-24); Assistant Professor and Lecturer at IIUC (2011-2022). About 15 years of teaching. Source: https://baiust.ac.bd/dr-mohammed-mahmudur-rahman/ (checked 2026-12-17).
 - **Education**: PhD in Science & Technology (University Sains Islam Malaysia, 2024; spelling as on page); M.Sc. in Computing System Engineering (Politecnico Di Milano, Italy, 2011); B.Sc. in CSE (IIUC, 2005).
 - **Research areas**: Distributed Database, Cyber Security, Data Science & Big Data, Human-Computer Interaction, Artificial Intelligence & Machine Learning.
-- **Relationship**: Taught Chinmoy in five courses (Artificial Intelligence, Data Mining, Data Mining Sessional, Machine Learning Sessional, Computer and Cyber Security) over his undergraduate studies.
+- **Relationship**: Taught Chinmoy in four courses (Artificial Intelligence, Data Mining, Data Mining Sessional, Machine Learning Sessional, Computer and Cyber Security) over his undergraduate studies.
 
 **Lab Performance (Mahmudur Rahman's courses)**
 
