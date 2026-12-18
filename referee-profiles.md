@@ -2,17 +2,16 @@
 
 Both referees are giving the recommendation letters. Use these official BAIUST pages whenever more information about a referee is needed (titles, dates, teaching years, degrees, research areas). Re-check the pages before relying on this summary.
 
-## Mamun Ahmed
-- Page: https://baiust.ac.bd/mamun-ahmed/
-- Email: mamun.cse@baiust.ac.bd
-- Associate Professor and Head of the Department, CSE, BAIUST (June 2024 - present); Additional Director, IQAC
-- Assistant Professor, BAIUST, June 2017 - June 2024; Lecturer, BAIUST, Feb 2016 - June 2017
-- Senior Lecturer, Britannia University, Dec 2015 - Feb 2016; Lecturer, Britannia University, Oct 2013 - Dec 2015
-- Page states "about 14 years of teaching experience (full time)" (used in letter)
-- Industry: RF Planning and Optimization Engineer, Motorola Bangladesh, 2006-2009
-- B.Sc. CSE, CUET (2001-2005); M.Sc. Signal Processing and Telecommunications, Blekinge Institute of Technology, Sweden (2010-2013); PhD (part time) CSE, BUET, ongoing (no completion year on page)
-- Research: blockchain, machine/deep learning, image processing, signal processing, wireless networks, IoT
-- 27 publications (10 journal, 16 conference, 1 book)
+## Syed Shakil Mahmud (replaces Mamun Ahmed as referee, decided 2026-12-18)
+- Page: https://baiust.ac.bd/syed-shakil-mahmud/ (read 2026-12-18)
+- Email: shakil.cse@baiust.ac.bd
+- Lecturer, Dept. of CSE, BAIUST, Oct 2024 - present (page lists no other teaching history)
+- M.Sc. (Engineering) CSE and B.Sc. (Engineering) CSE, Comilla University (no years on page)
+- Research ("Field of Work"): Computer Vision, Machine Learning, Digital Image Processing, AI
+- Publications on page: 2023 ICCIT (Safety Helmet Detection using YOLOv8, Best Paper); 2025 NCIM (Facial Gesture-Controlled Wheelchair); two further 2025 conference papers marked accepted
+- Page has no personal phone number; the numbers on it are the university's
+- Confirmed by the candidate (2026-12-18): he taught the candidate the same courses listed in the old Mamun Ahmed letter and supervised the candidate's capstone. [VERIFY] he joined Oct 2024, so check the "seven courses, A+ in all" and "top 10 of 70 in lab" lines still hold for his own courses.
+- The Mamun Ahmed letters were replaced (folder renamed letters/shakil-mahmud/); Mamun is no longer a referee.
 
 ## Dr. Mohammed Mahmudur Rahman
 - Page: https://baiust.ac.bd/dr-mohammed-mahmudur-rahman/ (re-checked 2026-12-17; page footer reads ©2023 BAIUST, so it may lag)
@@ -25,8 +24,3 @@ Both referees are giving the recommendation letters. Use these official BAIUST p
 - Publications: no count on page; about 31 listed entries (13 under Publications, 18 under Conference). Recent examples: 2024 Computer Fraud & Security (cybersecurity training and employee behaviour); 2024 Int. J. Computing (Wasserstein GAN); 2024 STI/IEEE (sentiment-integrated app recommendation)
 - Page lists no courses taught
 - [VERIFY] The page shows him at BAIUST only since Dec 2025, but his letter says he taught the candidate in four courses (admitted Fall 2022). Confirm how/when he taught the candidate at BAIUST.
-
-## Confirmed by the candidate (2026-12-16)
-- Mamun Ahmed was the candidate's batch coordinator from Fall 2022 (profile page shows him as Assistant Professor then; Associate Professor and Head only from June 2024, when the batch coordinator changed). After June 2024 he taught the candidate further courses.
-- He taught the candidate seven courses (theory and sessional); the candidate earned A+ in all of them.
-- Letterhead details checked against baiust.ac.bd on 2026-12-16: Syedpur, Adarsha Sadar, Cumilla; Tel 02339334212; info@baiust.ac.bd. The department page lists him as "Head of the Department (Acting)" while his own page does not say "Acting".
