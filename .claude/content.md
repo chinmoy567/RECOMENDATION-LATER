@@ -50,6 +50,31 @@ Courses each referee taught Chinmoy, with grades earned.
 
 - MUN program is "Master of Applied Science in Software Engineering (MAScSE)", offered jointly by the Faculty of Science and the Faculty of Engineering and Applied Science (https://www.mun.ca/become/graduate/programs-and-courses/software-engineering/). Course-based, 16 months, Fall intake. Use "MAScSE" and both faculties in all MUN letters.
 
+## Shakil (Syed Shakil Mahmud) - replaces Mamun Ahmed as referee (2026-12-18)
+
+Courses he taught Chinmoy (same list the old Mamun letter used; all A+): Computer Algorithms and Complexity, Digital Logic Design Sessional, Operating System Sessional, Data Communications Sessional, Database Management System Sessional, Computer Architecture and Design, Software Engineering and Design Patterns Sessional (CSE 318). [VERIFY] he joined Oct 2024, so confirm which of these were his.
+
+### Referee-Specific Content (Shakil)
+
+- **Title**: Lecturer, Department of CSE, BAIUST (Oct 2024 - present). M.Sc. and B.Sc. (Engineering) in CSE, Comilla University. Research: Computer Vision, Machine Learning, Digital Image Processing, AI. Email shakil.cse@baiust.ac.bd. Source: https://baiust.ac.bd/syed-shakil-mahmud/
+- **Microprocessor, Assembly Language and Computer Interfacing Sessional**: he taught it in Chinmoy's third year, second semester.
+- **Capstone selection**: Chinmoy went to him with his capstone idea in that period. Having seen his microprocessor lab work and his other lab and theory courses, he chose Chinmoy for the capstone project and supervised it.
+- He also taught Software Engineering and Design Patterns, and was Chinmoy's teacher for the Integrated Design Project.
+- Lab record: A+ in all seven courses, top 10 of 70 in his labs, never late in a lab; only late on the research paper from the capstone (letter says so).
+
+**Rescue Robot Capstone — Mahmudur Rahman's angle (SE methodology & documentation)**
+
+- For his fourth-year capstone project, built a teleoperated rescue robot decomposed into four independent modules (Arduino firmware, Pi control server, Pi media server, React dashboard) communicating through explicitly defined protocol contracts.
+- Applied design patterns in practice: monitor pattern for process supervision with automatic crash recovery, chain-of-validation pattern where both server and firmware independently verified every command before motors could move.
+- Dashboard featured real-time mapping, two-way audio, browser-based AI person detection, all running offline over local Wi-Fi with no cloud dependencies.
+- Wrote 187 automated tests (all passing) and produced professional-grade documentation: methodology report, architecture document, operator manual, and test report.
+
+---
+
+## Target program note (MUN)
+
+- MUN program is "Master of Applied Science in Software Engineering (MAScSE)", offered jointly by the Faculty of Science and the Faculty of Engineering and Applied Science (https://www.mun.ca/become/graduate/programs-and-courses/software-engineering/). Course-based, 16 months, Fall intake. Use "MAScSE" and both faculties in all MUN letters.
+
 ## Mamun (Dr. Mamun Ahmed)
 
 | Course Code | Course Name                                  | Grade |
@@ -80,7 +105,7 @@ Courses each referee taught Chinmoy, with grades earned.
 - His lab submissions were consistently among the best in the batch — thorough, well-structured, and completed ahead of time.
 - As batch coordinator who observed Chinmoy from Fall 2022 through his final semester, Mamun can attest that this consistent lab excellence was not limited to one course or one semester — it was a pattern across his entire undergraduate career.
 
-**Rescue Robot Capstone — Mamun's angle (systems & safety)**
+**Rescue Robot Capstone — Shakil's angle (systems & safety)**
 
 - Built a teleoperated rescue robot (Arduino + Raspberry Pi + React dashboard) for search-and-rescue over local Wi-Fi.
 - Designed layered safety: firmware-level dead-man timer stops motors within 2 s of communication loss, independent of all software above. Dual command validation at Pi and Arduino layers.

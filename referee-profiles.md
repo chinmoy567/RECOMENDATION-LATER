@@ -11,6 +11,7 @@ Both referees are giving the recommendation letters. Use these official BAIUST p
 - Publications on page: 2023 ICCIT (Safety Helmet Detection using YOLOv8, Best Paper); 2025 NCIM (Facial Gesture-Controlled Wheelchair); two further 2025 conference papers marked accepted
 - Page has no personal phone number; the numbers on it are the university's
 - Confirmed by the candidate (2026-12-18): he taught the candidate the same courses listed in the old Mamun Ahmed letter and supervised the candidate's capstone. [VERIFY] he joined Oct 2024, so check the "seven courses, A+ in all" and "top 10 of 70 in lab" lines still hold for his own courses.
+- Candidate added (2026-12-18): he taught the Microprocessor, Assembly Language and Computer Interfacing Sessional (3rd year, 2nd semester); the candidate then brought him the capstone idea and he chose the candidate for it after seeing microprocessor lab and other lab/theory results; he also taught Software Engineering and Design Patterns and the Integrated Design Project.
 - The Mamun Ahmed letters were replaced (folder renamed letters/shakil-mahmud/); Mamun is no longer a referee.
 
 ## Dr. Mohammed Mahmudur Rahman
